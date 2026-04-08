@@ -28,7 +28,7 @@ langgraph-checkpoint==2.1.1
 langgraph-prebuilt==0.6.4
 langgraph-sdk==0.2.0
 langsmith==0.4.14
-orjson==3.11.2
+orjson==3.11.6
 ormsgpack==1.10.0
 packaging==25.0
 proto-plus==1.26.1
